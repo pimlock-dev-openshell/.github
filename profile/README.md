@@ -5,13 +5,13 @@
 
 ### How this differs from ai-openshell
 
-[ai-openshell](https://github.com/ai-openshell) holds OpenShell itself. Projects here have their own maintainers and their own releases. Check a project's designation in the [index](https://github.com/pimlock-dev-openshell/community#extensions) before you run it.
+[ai-openshell](https://github.com/ai-openshell) holds OpenShell itself. Projects here have their own maintainers and their own releases. Check a project's designation in the [index](https://github.com/pimlock-dev-openshell/community#projects) before you run it.
 
 ### Get started
 
-- Find a project in the [index](https://github.com/pimlock-dev-openshell/community#extensions)
+- Find a project in the [index](https://github.com/pimlock-dev-openshell/community#projects)
 - Read the [rules](https://github.com/pimlock-dev-openshell/community/blob/main/RULES.md) every project follows
-- Propose a new project with the [proposal form](https://github.com/pimlock-dev-openshell/community/issues/new?template=propose-extension.yml). Once it is accepted, its repository starts from [repo-template](https://github.com/pimlock-dev-openshell/repo-template)
+- Propose a new project with the [proposal form](https://github.com/pimlock-dev-openshell/community/issues/new?template=propose-project.yml). Once it is accepted, its repository starts from [repo-template](https://github.com/pimlock-dev-openshell/repo-template)
 - For OpenShell itself, start with the [docs](https://docs.nvidia.com/openshell/latest/) and the [ai-openshell community channels](https://github.com/ai-openshell)
 
 ---
