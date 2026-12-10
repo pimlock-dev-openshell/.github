@@ -22,8 +22,8 @@ Use [Conventional Commits](https://www.conventionalcommits.org/), such as `fix: 
 
 ## Pull requests
 
-Pull requests need passing checks and an approval from a code owner before they merge. Code owners are the extension's maintainers team, named in `.github/CODEOWNERS`.
+Pull requests need passing checks and an approval from a code owner before they merge. Code owners are the project's maintainers team, named in `.github/CODEOWNERS`.
 
-## New extensions
+## New projects
 
-Propose a new extension in the [community repository](https://github.com/pimlock-dev-openshell/community/issues/new?template=propose-extension.yml). [RULES.md](https://github.com/pimlock-dev-openshell/community/blob/main/RULES.md) describes what an extension needs before it is accepted.
+Propose a new project in the [community repository](https://github.com/pimlock-dev-openshell/community/issues/new?template=propose-project.yml). [RULES.md](https://github.com/pimlock-dev-openshell/community/blob/main/RULES.md) describes what a project needs before it is accepted.
